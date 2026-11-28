@@ -26,12 +26,13 @@ Repositorios en desarrollo:
 
 ---
 # Proximamente:
-* `TO.DO.LIST`
-Mi próximo proyecto para practicar automatización en diferentes librerías de python...
-`(Estará aquí dentro de poco...)`
 
 * `Mchat`
-Un reto personal para ver hasta dónde llegan mis conocimientos de programación. 
+Un reto personal para ver hasta dónde llegan mis conocimientos de programación.
+### Abarcará:
+- Mensajeria offline por medio de puertos en dispositivos conectados al mismo WLAN `(aún sin internet)`
+- Cifrado básico `(principalmente para experimentar como primera versión)`
+- *Con el tiempo...* funcionar tanto offline como online con una característica especial: `Anonimato` 
 `(Estará aquí dentro de poco...)`
 ---
 ## MMLabs no es una organización ni una empresa, es solamente mi laboratorio para practicar y publicar mis proyectos como estudiante.
