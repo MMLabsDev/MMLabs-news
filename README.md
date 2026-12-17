@@ -1,21 +1,22 @@
 # MMLabs-news
 Find out about the news, updates, and releases from my profile
 ---
-Repositorios en desarrollo:
-* `Multicode-system (v.3.0)`: _100% terminado_
-`Con mejoras en mira`
-<img width="525" height="427" alt="image" src="https://github.com/user-attachments/assets/9b70e2d0-582b-4f9c-8b12-a85a72ab0ced" />
+#Feliz Navidad Desarrolladores!
 
-### ***Ahora*** ya incluye:
-- Mejoras de compatibilidad 
-- Eliminación de rich como librería principal (archivo .toml)
-- Interfaz más llamativa y moderna (Sin Rich)
-- Mejoras en chatbot (Aunque no muy notables aún)
-- División del proyecto para una mejor optimización. (Estructura escalable)
-- Eliminación de pyperclip como dependecia.
+Repositorios en desarrollo:
+* `Multicode-system (v.4.0)`: _Trabajando en ello_
+  `Proximamente...`
+<img width="675" height="453" alt="image" src="https://github.com/user-attachments/assets/22a7436b-35c3-4608-afab-04cadc97d194" />
+
+
+
+### ***Esta edición*** incluye:
+- Interfaz más llamativa desde terminal
+- Compatibilidad al máximo (Sin librerías externas)
+- Una sorpresa para los que lo usen ;)
 ---
 
-* `Cibertoolkit (new)`: _70% terminado_
+* `Cibertoolkit`: _En espera..._
 <img width="1018" height="768" alt="image" src="https://github.com/user-attachments/assets/7947fb98-2a29-4a57-8f6b-f80f2ca68e88" />
 
 - Experimentación de funciones con redes
