@@ -14,11 +14,14 @@ Repositorios en desarrollo:
 ### ***Esta edición*** incluye:
 - Interfaz más llamativa desde terminal
 - Compatibilidad al máximo (Sin librerías externas)
+- Más de 12 tipos de codificación
 - Una sorpresa para los que lo usen ;)
 ---
 
 * `Cibertoolkit`: _En espera..._
 <img width="1018" height="768" alt="image" src="https://github.com/user-attachments/assets/7947fb98-2a29-4a57-8f6b-f80f2ca68e88" />
+
+> Nota: Avanzaré más en este repositorio cuando domine mejor las librerías de redes👷
 
 - Experimentación de funciones con redes
 - Comprobación de un buen funcionamiento
